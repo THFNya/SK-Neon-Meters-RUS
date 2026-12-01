@@ -1,2 +1,0 @@
-[Variables]
-Probe=0
